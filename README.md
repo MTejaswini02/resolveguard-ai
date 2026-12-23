@@ -5,8 +5,8 @@ ResolveGuard AI is an end-to-end **Agentic AI backend** for e-commerce customer 
 ---
 ## Live Demo
 
-- **Frontend (Streamlit Console):** `https://your-app-name.streamlit.app`
-- **Backend API (Swagger Docs):** `https://your-backend-name.onrender.com/docs`
+- **Frontend (Streamlit Console):** `https://resolveguard-ai.streamlit.app/`
+- **Backend API (Swagger Docs):** `https://resolveguard-ai.onrender.com`
 
 > **Note:** Hosted on free-tier infrastructure—first load may take ~30–60s to wake up after inactivity.
 
