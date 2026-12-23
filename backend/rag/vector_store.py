@@ -1,6 +1,6 @@
 import os
 from langchain_chroma import Chroma
-from langchain_community.embeddings import HuggingFaceEmbeddings
+from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from backend.rag.document_loader import load_and_chunk_policies
 
 CHROMA_PERSIST_DIR = "chroma_db"
@@ -9,8 +9,10 @@ EMBEDDING_MODEL = "all-MiniLM-L6-v2"
 
 
 def get_embeddings():
-    return HuggingFaceEmbeddings(model_name=EMBEDDING_MODEL)
-
+    return GoogleGenerativeAIEmbeddings(
+        model="gemini-embedding-001",
+        google_api_key=os.getenv("GEMINI_API_KEY"),
+    )
 
 def build_vector_store(force_rebuild: bool = False) -> Chroma:
     """Indexes policy PDF chunks into a persistent local ChromaDB collection."""
