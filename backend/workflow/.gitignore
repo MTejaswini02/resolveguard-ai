@@ -1,0 +1,19 @@
+# Environment & Secrets
+.env
+*.env
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Vector Store (rebuild locally or on deploy)
+chroma_db/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
