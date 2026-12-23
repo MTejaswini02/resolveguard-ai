@@ -150,8 +150,13 @@ with st.sidebar:
 
     st.markdown("---")
     if view == "Customer Support" and st.button("🧹 Clear Chat History", use_container_width=True):
-        st.session_state.messages = []
-        st.rerun()
+        try:
+            res = requests.delete(f"{API_BASE_URL}/chat/{selected_customer["id"]}", timeout=15)
+            res.raise_for_status()
+            st.session_state.messages = []
+            st.rerun()
+        except Exception as e:
+            st.error(f"Could not clear history: {e}")
 
 # ============================================================
 # HERO HEADER

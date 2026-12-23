@@ -216,3 +216,9 @@ def get_user_chat_history(user_id: int, db: Session = Depends(get_db)):
         }
         for r in rows
     ]
+
+@app.delete("/chat/{user_id}")
+def clear_chat_history(user_id: int, db: Session = Depends(get_db)):
+    db.query(ChatHistory).filter(ChatHistory.user_id == user_id).delete()
+    db.commit()
+    return {"status": "cleared"}
