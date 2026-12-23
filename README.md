@@ -10,7 +10,7 @@ ResolveGuard AI is an end-to-end **Agentic AI backend** for e-commerce customer 
 
 > **Note:** Hosted on free-tier infrastructure—first load may take ~30–60s to wake up after inactivity.
 
---
+---
 
 ## Architecture Overview
 
