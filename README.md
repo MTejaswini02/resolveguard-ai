@@ -3,6 +3,14 @@
 ResolveGuard AI is an end-to-end **Agentic AI backend** for e-commerce customer support and operations. It combines **Retrieval-Augmented Generation (RAG)**, **PostgreSQL tool calling**, **structured intent & sentiment triage**, and **Human-in-the-Loop (HITL) approvals** powered by **LangGraph** `interrupt()` and persistent checkpointing.
 
 ---
+## Live Demo
+
+- **Frontend (Streamlit Console):** `https://your-app-name.streamlit.app`
+- **Backend API (Swagger Docs):** `https://your-backend-name.onrender.com/docs`
+
+> **Note:** Hosted on free-tier infrastructure—first load may take ~30–60s to wake up after inactivity.
+
+--
 
 ## Architecture Overview
 
